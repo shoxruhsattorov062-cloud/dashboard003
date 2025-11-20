@@ -1,0 +1,23 @@
+id,name,position,rate,degree,hireDate,phone,email,1.1,1.2,1.3,1.4,2.1,2.2,3.1,3.2,3.3,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,4.10,4.11,5.1,5.2,5.3,6.1,6.2
+1,"K.K. Bekanov","Kafedra mudiri",1.25,"t.f.d.(DSc)","2010-09-01","+998901234567","bekanov@example.com",8,3,2,5,8,2,5,2,4,2,2,8,5,1.2,8,3,3,4,2,2,5,0,4,4,4
+2,"E.Y. Safarov","Professor",1.25,"Professor","2005-08-15","+998902345678","safarov@example.com",7,3,0,0,5,1,4,0,2,1,2,6,4,2,6,1,0,0,1,1,3,0,2,0,0
+3,"A. Egamberdiev","Professor",1.25,"Professor","2012-01-20","+998903456789","egamberdiev@example.com",6,3,1,0,3,1,3,1,2,1,0,4,3,1,4,0,0,0,0,0,2,0,0,4,0
+4,"E.R. Mirmaxmudov","Professor",1.25,"Professor","2008-03-10","+998904567890","mirmaxmudov@example.com",6,2,0,0,0,1,2,0,2,0.5,0,4,2,1,2,0,0,0,0,0,1,0,0,0,0
+5,"Z.D. Oxunov","Dotsent",1,"t.f.f.d.(PhD)","2015-09-01","+998905678901","oxunov@example.com",7,3,2,0,3,2,4,1,3,1,0,4,2,0,4,1,0,3,1,0,4,0,4,0,0
+6,"O.G. Shukina","Dotsent",1,"Dotsent","2014-02-18","+998906789012","shukina@example.com",8,3,1,0,4,2,4,0,3,1.5,0,4,3,1,4,1,0,0,0,1,0,0,0,4,0
+7,"A.A. Ibraimova","Dotsent",1.25,"t.f.f.d.(PhD)","2016-08-25","+998907890123","ibraimova@example.com",8,3,0,0,3,1,5,0,4,0,0,4,1,0.5,2,0,0,0,0,0,5,0,4,0,5
+8,"A.S. Ro‘ziyev","Katta o‘qituvchi",1,"Katta o‘qituvchi","2018-09-03","+998908901234","roziyev@example.com",7,3,1,0,3,2,4,1,3,2,0,2,2,0,4,1,0,0,1,1,2,0,0,0,0
+9,"O.Z. Arabov","Katta o‘qituvchi",1.25,"Katta o‘qituvchi","2017-06-12","+998909012345","arabov@example.com",8,3,0,0,3,1,5,0,4,1,0,0,1,0.2,2,0,0,0,0,1,4,4,0,2,0
+10,"S.S. Salohitdinova","Katta o‘qituvchi",1,"Katta o‘qituvchi","2019-01-15","+998911234567","salohitdinova@example.com",7,3,0,0,0,1,5,0,3,0,0,2,0,0,2,0,0,0,0,0,0,0,5,0,0
+11,"I. O‘. Abdullayev","Katta o‘qituvchi",1,"PhD","2020-09-01","+998912345678","abdullayev@example.com",8,3,0,0,0,0,5,0,3,0.5,0,0,2,0,2,0,0,2,0,0,0,0,5,0,0
+12,"Sh.Sh. Ochilov","Katta o‘qituvchi",1.25,"Katta o‘qituvchi","2018-11-05","+998913456789","ochilov@example.com",8,3,0,0,5,1,5,0,2,0,0,0,3,1,2,1,0,2,0,0,0,0,0,0,0
+13,"B.N. Yusupov","Katta o‘qituvchi",1.25,"PhD","2021-02-10","+998914567890","yusupov.b@example.com",8,3,0,5,0,2,4,0,3,0.5,0,0,1,0.5,2,2,0,2,0,0,0,0,0,0,0
+14,"S.T. Uvrayimov","Katta o‘qituvchi",1.25,"Katta o‘qituvchi","2019-08-20","+998915678901","uvrayimov@example.com",8,3,0,2,0,1,4,0,2,0.5,0,0,0,0,2,0,3,0,0,0,0,0,0,0,0
+15,"O. G‘. Yusupjonov","Katta o‘qituvchi",1.25,"PhD","2022-01-10","+998916789012","yusupjonov@example.com",8,3,0,2,3,1,5,0,3,2,0,8,1,0.4,2,1,3,2,0,0,2,0,0,0,0
+16,"N.T. Mirjalolov","O‘qituvchi",1.25,"O‘qituvchi","2022-09-01","+998931234567","mirjalolov@example.com",8,3,0,0,0,0,5,0,2,0,0,0,3,0,2,0,0,2,0,0,0,0,0,0,0
+17,"M.I. Nuretdinova","O‘qituvchi",0.75,"O‘qituvchi","2023-02-15","+998932345678","nuretdinova@example.com",8,3,0,0,0,0,5,0,3,0,0,0,1,0,2,0,0,2,0,0,0,0,0,0,0
+18,"Y.X. Ergasheva","O‘qituvchi",1,"O‘qituvchi","2022-11-20","+998933456789","ergasheva@example.com",8,3,0,4,0,2,4,0,3,0,0,2,1,0.7,2,0,0,0,0,0,0,0,0,0,2
+19,"B.Sh. Toshonov","O‘qituvchi",1,"O‘qituvchi","2023-09-01","+998934567890","toshonov@example.com",8,3,0,0,3,0,1,0,1,0,0,0,1,0,2,1,0,1,0,0,1,0,0,0,0
+20,"J.K. Ibragimov","O‘qituvchi",1.25,"O‘qituvchi","2023-08-18","+998941234567","ibragimov@example.com",8,3,0,4,0,2,2,0,2,1,0,2,1,0,2,1,0,1,0,0,1,0,0,2,0
+21,"Sh.M. Gulov","O‘qituvchi",1.25,"O‘qituvchi","2023-03-01","+998942345678","gulov@example.com",8,3,0,4,2,1,2,0,2,0,0,0,1,0,2,2,0,1,0,0,0,0,0,0,0
+22,"S.A. Atabayev","Stajyor o‘qituvchi",1.25,"Stajyor","2024-01-05","+998943456789","atabayev@example.com",8,3,0,4,0,1,2,0,2,1,0,10,1,0.2,2,0.7,0,0,0,0,1,0,0,0,2
